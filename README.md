@@ -22,15 +22,17 @@ See [examples/example-output.md](./examples/example-output.md) for what the outp
 
 ### 1. Export your data
 
-You don't need API access — every platform has a native CSV export.
+You don't need API access — every platform has a native CSV export. Last 7 days, default columns, you're done.
 
-| Platform | Where | What to export |
-|---|---|---|
-| **Meta** | Ads Manager → Campaigns → set date range → Export → CSV | Default columns. Make sure Spend, Purchases, Purchase ROAS, Link Clicks, and CTR are visible. |
-| **Google Ads** | Campaigns → Reports → Download → CSV | Default columns. Must include Cost, Clicks, Conversions, Conv. value, Cost / conv. |
-| **Shopify** | Analytics → Reports → "Sales by product" | Set the same date range as the ad platforms. |
+| Platform | Where |
+|---|---|
+| **Meta** | Ads Manager → Campaigns → date range = "Last 7 days" → Export → CSV |
+| **Google Ads** | Campaigns → Reports → Download → CSV (default view, last 7 days) |
+| **Shopify** | Analytics → Reports → "Sales by product" → date range = same week → Export |
 
-You can use any subset — if you only run Meta, just paste Meta. The prompt skips sections it has no data for.
+The prompt is column-tolerant. If your export is missing something it needs (like Purchase ROAS or Conv. value), the report will tell you exactly which column to add to next week's export — it won't guess.
+
+You can use any subset of the three. If you only run Meta, just paste Meta. The prompt skips sections it has no data for.
 
 ### 2. Open the prompt
 
